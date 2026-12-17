@@ -1,0 +1,13 @@
+name: HalloweenIFrames
+version: 0.2.1
+main: net.studiodom.halloweeniframes.HalloweenIFrames
+api-version: '1.21'
+description: ハロウィン台のモブとプレイヤーの無敵時間を短くする
+commands:
+  hwiframes:
+    description: HalloweenIFrames の設定を読み直す
+    usage: /hwiframes reload
+    permission: halloweeniframes.admin
+permissions:
+  halloweeniframes.admin:
+    default: op

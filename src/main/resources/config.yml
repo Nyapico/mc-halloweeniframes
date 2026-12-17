@@ -1,0 +1,13 @@
+# 無敵時間の上限（tick）。hwtest の実測: 4 → 実際に無敵 2 tick、5・6 → 3 tick、バニラ 20 → 10 tick。
+# 11-01 3 tick（5）
+max-no-damage-ticks: 5
+# 対象のワールド（空ならすべてのワールド）
+worlds: []
+# 攻撃ゲージ（チャージ）が max-charge 以下で殴ったときの近接ダメージを damage に固定する。
+# 11-01 に hwboss で試したが、統合版はゲージが無く連打になるため不採用（enabled: false）
+weak-hit:
+  enabled: false
+  max-charge: 0.5
+  damage: 0.1
+# 殴ったときのチャージとダメージをログに残す（調査用）
+debug: false
